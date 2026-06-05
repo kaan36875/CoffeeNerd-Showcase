@@ -23,7 +23,7 @@ As the sole Developer and Product Manager, I managed the complete end-to-end pro
 *   **Product Management:** End-to-end lifecycle management
 
 ### 📥 Download
-[**👉 Download CoffeeNerd on the App Store Here**](#) *(Not: Buradaki "#" işareti yerine kendi App Store linkini yapıştır)*
+[**👉 Download CoffeeNerd on the App Store Here**](https://apps.apple.com/us/app/coffeenerd-ai-brew-tracker/id6762415518)
 
 ---
 *Designed and Developed by Kaan Beyazkılıç*
