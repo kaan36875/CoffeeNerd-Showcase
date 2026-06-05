@@ -1,7 +1,6 @@
 # ☕ CoffeeNerd – Specialty Coffee App
 
 ![App Store Available](https://img.shields.io/badge/Available_on-App_Store-black?style=for-the-badge&logo=apple)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&logo=swift&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 > **Note:** This repository is a showcase. The source code for CoffeeNerd is private as it is a commercially deployed application. 
@@ -18,7 +17,7 @@ As the sole Developer and Product Manager, I managed the complete end-to-end pro
 *   **App Store Ready:** Fully compliant with Apple's strict review guidelines and successfully deployed.
 
 ### 🛠️ Built With
-*   **Front-end:** SwiftUI & Flutter
+*   **Front-end:** Flutter
 *   **Design:** Custom Brand Identity & UI/UX Design
 *   **Product Management:** End-to-end lifecycle management
 
